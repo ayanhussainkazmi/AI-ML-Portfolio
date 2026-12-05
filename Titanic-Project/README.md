@@ -1,16 +1,25 @@
 # Titanic Survival Analysis
 
-Titanic ke 891 musafiron ke data par Pandas aur Matplotlib se analysis.
+Exploratory data analysis of the Titanic dataset (891 passengers) using Python, Pandas and Matplotlib.
 
-## Nateeje
-- Overall survival: 38%
-- Aurtein 74%, mard 19%
-- Class 1: 63%, Class 2: 47%, Class 3: 24%
-- Family size 4: 72% (sabse zyada), akele: 30%
-- Embarked: C 55%, Q 39%, S 34%
+## Questions
+- Which groups of passengers were most likely to survive?
+- How did sex, ticket class, family size and port of embarkation relate to survival?
+
+## Key Findings
+- Overall survival rate: 38%
+- Women: 74% survived, men: 19%
+- By class: 1st 63%, 2nd 47%, 3rd 24%
+- Family size: 4 people had the highest survival rate (72%), solo travelers 30%
+- Port of embarkation: Cherbourg 55%, Queenstown 39%, Southampton 34%
+- Cherbourg's higher rate is partly explained by more first-class passengers (about 51% vs 20% at Southampton)
+
+## Data Cleaning
+- Filled missing Age values with the mean
+- Dropped Cabin from analysis (about 77% missing)
 
 ## Tools
 Python, Pandas, Matplotlib
 
-## Next
-Prediction model (scikit-learn)
+## Next Steps
+- Build a prediction model with scikit-learn

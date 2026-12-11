@@ -14,17 +14,18 @@ Exploratory data analysis of the Titanic dataset (891 passengers) using Python, 
 - Port of embarkation: Cherbourg 55%, Queenstown 39%, Southampton 34%
 - Cherbourg's higher rate is partly explained by more first-class passengers (about 51% vs 20% at Southampton)
 
-## Data Cleaning
-- Filled missing Age values with the mean
-- Dropped Cabin from analysis (about 77% missing)
-- ## Prediction Model
-- Features: Sex, Pclass, Age, FamilySize, Fare
-- Logistic Regression: 80.4% accuracy
-- Decision Tree: 75.9% (overfits without a depth limit)
-- Confusion matrix (Logistic): [[92 13] [22 52]]
+## Prediction Model
+* Features: Sex, Pclass, Age, FamilySize, Fare
+* Logistic Regression: 80.4% accuracy
+* Decision Tree (default): 75.9% accuracy (overfits without a depth limit)
+* Decision Tree (`max_depth=3`): 79.9% accuracy (reduced overfitting)
+* Confusion Matrix (Logistic Regression): `[[92, 13], [22, 52]]`
 
 ## Tools
-Python, Pandas, Matplotlib
+Python, Pandas, Matplotlib, Scikit-learn
 
+## Next Steps
+* Experiment with Random Forest and ensemble models
+* Apply feature engineering to improve model accuracy
 ## Next Steps
 - Build a prediction model with scikit-learn

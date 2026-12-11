@@ -17,6 +17,11 @@ Exploratory data analysis of the Titanic dataset (891 passengers) using Python, 
 ## Data Cleaning
 - Filled missing Age values with the mean
 - Dropped Cabin from analysis (about 77% missing)
+- ## Prediction Model
+- Features: Sex, Pclass, Age, FamilySize, Fare
+- Logistic Regression: 80.4% accuracy
+- Decision Tree: 75.9% (overfits without a depth limit)
+- Confusion matrix (Logistic): [[92 13] [22 52]]
 
 ## Tools
 Python, Pandas, Matplotlib

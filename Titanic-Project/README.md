@@ -23,6 +23,15 @@ Exploratory data analysis of the Titanic dataset (891 passengers) using Python, 
 
 ## Tools
 Python, Pandas, Matplotlib, Scikit-learn
+## Model Comparison (same 179-passenger test set)
+| Model | Accuracy |
+|---|---|
+| Decision Tree (unlimited depth) | 75.9% |
+| Decision Tree (max_depth=3) | 79.9% |
+| Logistic Regression | 80.4% |
+| Random Forest (100 trees, max_depth=5) | 81.0% |
+
+Most important feature (Random Forest): Sex (47%), then Fare (19%), Pclass (14%).
 
 ## Next Steps
 * Experiment with Random Forest and ensemble models
